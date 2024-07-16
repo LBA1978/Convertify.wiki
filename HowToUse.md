@@ -1,3 +1,5 @@
+Convertify offers a simple user interface. To convert amounts simply:
+
 1.	Enter Amount: Input the amount you want to convert.
 2.	Select Currencies: Choose the currencies you want to convert from and to using the dropdown menus.
 3.	Convert: Click the "Convert" button to see the converted amount.
